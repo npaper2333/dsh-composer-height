@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Composer height",
+    "description": "Shows a grey circular collapse/expand button at the composer's top-right, matching the bottom-left plus button, once a multi-line draft makes it tall: click to shrink smoothly back to empty-input height, click again to expand.",
+    "detail": "docs/DETAIL.md"
+  }
+}

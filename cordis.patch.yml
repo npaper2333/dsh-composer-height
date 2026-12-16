@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-height
+      name: '@local/dsh-composer-height'
